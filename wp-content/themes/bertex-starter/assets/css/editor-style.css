@@ -1,0 +1,170 @@
+/**
+ * editor-style.css — Block editor styles
+ *
+ * Mirrors the key typographic and colour variables from style.css so the
+ * editing experience matches the front end. Loaded via add_editor_style().
+ *
+ * @package BertexStarter
+ * @since   1.0.0
+ */
+
+/* Import the same custom properties from the theme root */
+:root {
+	--color-primary:       #1a73e8;
+	--color-primary-dark:  #1558b0;
+	--color-primary-light: #d2e3fc;
+	--color-accent:        #e91e63;
+	--color-dark:          #1a1a2e;
+	--color-light:         #f8f9fa;
+	--color-white:         #ffffff;
+	--color-text:          #1a1a2e;
+	--color-text-muted:    #6c757d;
+	--color-border:        #dee2e6;
+	--color-bg-alt:        #f8f9fa;
+
+	--font-base:           system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+	--font-heading:        var(--font-base);
+	--font-mono:           ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+
+	--text-xs:   0.75rem;
+	--text-sm:   0.875rem;
+	--text-base: 1rem;
+	--text-lg:   1.125rem;
+	--text-xl:   1.25rem;
+	--text-2xl:  clamp(1.5rem, 3vw, 2rem);
+	--text-3xl:  clamp(1.875rem, 4vw, 2.5rem);
+	--text-4xl:  clamp(2.25rem, 5vw, 3rem);
+
+	--weight-regular:  400;
+	--weight-medium:   500;
+	--weight-semibold: 600;
+	--weight-bold:     700;
+
+	--leading-tight:  1.2;
+	--leading-snug:   1.375;
+	--leading-normal: 1.6;
+
+	--content-width: 760px;
+	--wide-width:    1200px;
+
+	--radius-base: 4px;
+	--radius-md:   6px;
+
+	--space-2: 0.5rem;
+	--space-3: 0.75rem;
+	--space-4: 1rem;
+	--space-6: 1.5rem;
+	--space-8: 2rem;
+}
+
+/* Editor body wrapper */
+body {
+	font-family: var(--font-base);
+	font-size: var(--text-base);
+	line-height: var(--leading-normal);
+	color: var(--color-text);
+}
+
+/* Post title */
+.editor-post-title__block .editor-post-title__input,
+.wp-block-post-title {
+	font-family: var(--font-heading);
+	font-size: var(--text-4xl);
+	font-weight: var(--weight-bold);
+	line-height: var(--leading-tight);
+	color: var(--color-dark);
+}
+
+/* Headings */
+h1, h2, h3, h4, h5, h6,
+.wp-block-heading {
+	font-family: var(--font-heading);
+	font-weight: var(--weight-bold);
+	line-height: var(--leading-tight);
+	color: var(--color-dark);
+}
+
+h1 { font-size: var(--text-4xl); }
+h2 { font-size: var(--text-3xl); }
+h3 { font-size: var(--text-2xl); }
+h4 { font-size: var(--text-xl); }
+h5 { font-size: var(--text-lg); }
+h6 { font-size: var(--text-base); }
+
+/* Links */
+a {
+	color: var(--color-primary);
+}
+
+/* Blockquote */
+.wp-block-quote {
+	border-left: 4px solid var(--color-primary);
+	background-color: var(--color-bg-alt);
+	padding: var(--space-4) var(--space-8);
+	margin: var(--space-8) 0;
+}
+
+.wp-block-quote cite,
+.wp-block-quote footer {
+	font-size: var(--text-sm);
+	font-style: normal;
+	font-weight: var(--weight-semibold);
+	color: var(--color-text-muted);
+}
+
+/* Code */
+.wp-block-code,
+code,
+pre {
+	font-family: var(--font-mono);
+}
+
+.wp-block-code {
+	background-color: var(--color-dark);
+	color: var(--color-light);
+	padding: var(--space-6);
+	border-radius: var(--radius-md);
+}
+
+/* Separator */
+.wp-block-separator {
+	border-top: 1px solid var(--color-border);
+}
+
+/* Buttons */
+.wp-block-button__link {
+	background-color: var(--color-primary);
+	color: var(--color-white);
+	border-radius: var(--radius-base);
+	font-weight: var(--weight-medium);
+}
+
+/* Pullquote */
+.wp-block-pullquote {
+	border-top: 4px solid var(--color-primary);
+	border-bottom: 4px solid var(--color-primary);
+}
+
+/* Verse */
+.wp-block-verse {
+	font-family: var(--font-mono);
+	background-color: var(--color-bg-alt);
+	padding: var(--space-4) var(--space-6);
+	border-radius: var(--radius-md);
+}
+
+/* Table */
+.wp-block-table table {
+	border-collapse: collapse;
+}
+
+.wp-block-table td,
+.wp-block-table th {
+	border: 1px solid var(--color-border);
+	padding: var(--space-3) var(--space-4);
+}
+
+.wp-block-table th {
+	background-color: var(--color-bg-alt);
+	font-weight: var(--weight-semibold);
+}

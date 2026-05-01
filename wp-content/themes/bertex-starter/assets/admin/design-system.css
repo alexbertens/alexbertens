@@ -1,0 +1,227 @@
+/* Bertex Design System — admin styles */
+
+#btx-ds-app {
+    margin-top: 16px;
+}
+
+.btx-ds-form {
+    max-width: 1200px;
+}
+
+.btx-ds-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(360px, 480px);
+    gap: 24px;
+    align-items: start;
+}
+
+@media (max-width: 1100px) {
+    .btx-ds-layout {
+        grid-template-columns: 1fr;
+    }
+}
+
+.btx-ds-section {
+    margin-bottom: 28px;
+    border-top: 1px solid #ddd;
+    padding-top: 20px;
+}
+
+.btx-ds-section:first-child {
+    border-top: 0;
+    padding-top: 0;
+}
+
+.btx-ds-section h2 {
+    margin: 0 0 12px;
+    font-size: 18px;
+}
+
+.btx-ds-section .description {
+    color: #555;
+    margin: 0 0 12px;
+}
+
+.btx-ds-subsection {
+    background: #f9f9f9;
+    padding: 16px;
+    border-radius: 6px;
+    margin-bottom: 16px;
+}
+
+.btx-ds-subsection h3 {
+    margin: 0 0 12px;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #666;
+}
+
+.btx-ds-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px 16px;
+}
+
+.btx-ds-grid--3 {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.btx-ds-control {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    margin-bottom: 8px;
+}
+
+.btx-ds-control label {
+    font-weight: 500;
+    font-size: 12px;
+    color: #333;
+}
+
+.btx-ds-control input,
+.btx-ds-control select {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 6px 8px;
+    border: 1px solid #8c8f94;
+    border-radius: 4px;
+    background: #fff;
+}
+
+.btx-ds-control input[type="number"] {
+    max-width: 160px;
+}
+
+.btx-ds-color-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 8px;
+}
+
+.btx-ds-color-row input[type="text"] {
+    flex: 1;
+    min-width: 0;
+}
+
+.btx-ds-color-row .btx-ds-color-key {
+    flex: 0 0 140px;
+}
+
+.btx-ds-swatch {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    border: 1px solid rgba(0, 0, 0, 0.15);
+    flex-shrink: 0;
+}
+
+.btx-ds-color-remove {
+    cursor: pointer;
+    background: transparent;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    padding: 4px 8px;
+    color: #777;
+}
+
+.btx-ds-color-remove:hover {
+    color: #b32d2e;
+    border-color: #b32d2e;
+}
+
+.btx-ds-add-color {
+    margin-top: 6px;
+}
+
+.btx-ds-preview {
+    position: sticky;
+    top: 32px;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 16px;
+}
+
+.btx-ds-preview-toolbar {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 12px;
+    flex-wrap: wrap;
+}
+
+.btx-ds-preview-toolbar label {
+    font-size: 12px;
+    color: #555;
+    font-weight: 500;
+}
+
+.btx-ds-preview-toolbar input[type="range"] {
+    flex: 1;
+    min-width: 120px;
+}
+
+.btx-ds-iframe-wrap {
+    border: 1px solid #ddd;
+    background: #fff;
+    overflow: hidden;
+    margin: 0 auto;
+    transition: width 0.15s ease;
+    max-width: 100%;
+}
+
+.btx-ds-iframe-wrap iframe {
+    border: 0;
+    width: 100%;
+    height: 640px;
+    display: block;
+}
+
+#btx-ds-save-bar {
+    margin-top: 24px;
+    padding: 16px;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+#btx-ds-save-status {
+    font-style: italic;
+    color: #555;
+}
+
+#btx-ds-save-status.is-success {
+    color: #1a7e34;
+    font-style: normal;
+}
+
+#btx-ds-save-status.is-error {
+    color: #b32d2e;
+    font-style: normal;
+}
+
+.btx-ds-output-info {
+    margin-left: auto;
+    font-size: 12px;
+    color: #666;
+}
+
+.btx-ds-output-info code {
+    background: #f0f0f1;
+    padding: 2px 6px;
+    border-radius: 3px;
+}
+
+.btx-ds-checkbox {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 8px;
+    font-size: 13px;
+}
