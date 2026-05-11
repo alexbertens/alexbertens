@@ -65,7 +65,7 @@
             "h1": {
                 "typography": {
                     "fontFamily": "var(--wp--preset--font-family--heading)",
-                    "fontSize": "var(--wp--preset--font-size--4xl)",
+                    "fontSize": "var(--wp--preset--font-size--5-xl)",
                     "fontWeight": "var(--wp--custom--font-weight--bold)",
                     "lineHeight": "var(--wp--custom--line-height--tight)"
                 }
@@ -73,7 +73,7 @@
             "h2": {
                 "typography": {
                     "fontFamily": "var(--wp--preset--font-family--heading)",
-                    "fontSize": "var(--wp--preset--font-size--3xl)",
+                    "fontSize": "var(--wp--preset--font-size--4-xl)",
                     "fontWeight": "var(--wp--custom--font-weight--bold)",
                     "lineHeight": "var(--wp--custom--line-height--tight)"
                 }
@@ -81,7 +81,7 @@
             "h3": {
                 "typography": {
                     "fontFamily": "var(--wp--preset--font-family--heading)",
-                    "fontSize": "var(--wp--preset--font-size--2xl)",
+                    "fontSize": "var(--wp--preset--font-size--3xl)",
                     "fontWeight": "var(--wp--custom--font-weight--semibold)",
                     "lineHeight": "var(--wp--custom--line-height--snug)"
                 }
@@ -89,7 +89,7 @@
             "h4": {
                 "typography": {
                     "fontFamily": "var(--wp--preset--font-family--heading)",
-                    "fontSize": "var(--wp--preset--font-size--xl)",
+                    "fontSize": "var(--wp--preset--font-size--2xl)",
                     "fontWeight": "var(--wp--custom--font-weight--semibold)",
                     "lineHeight": "var(--wp--custom--line-height--snug)"
                 }

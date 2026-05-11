@@ -121,6 +121,10 @@ class BTX_Design_System {
 
 	public function type_steps(): array {
 		// Modular-scale powers. Negative = body subscale, positive = heading subscale.
+		// Slugs containing a digit MUST be hyphenated (4-xl not 4xl) because
+		// WP_Theme_JSON normalizes slugs via _wp_to_kebab_case, which inserts
+		// a hyphen between any digit and letter — so "4xl" silently becomes
+		// "4-xl" in the generated --wp--preset--font-size--* variable name.
 		return [
 			'xs'   => -2,
 			'sm'   => -1,
@@ -129,8 +133,8 @@ class BTX_Design_System {
 			'xl'   => 2,
 			'xxl'  => 3,
 			'xxxl' => 4,
-			'4xl'  => 5,
-			'5xl'  => 6,
+			'4-xl' => 5,
+			'5-xl' => 6,
 		];
 	}
 

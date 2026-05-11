@@ -236,8 +236,10 @@
         css += '  --' + prefix + '-font-heading: ' + head + ';\n';
         css += '  --' + prefix + '-font-body: ' + body + ';\n';
 
-        // type sizes — must match PHP type_steps in class-btx-design-system.php
-        var typeSteps = { xs: -2, sm: -1, base: 0, lg: 1, xl: 2, xxl: 3, xxxl: 4, '4xl': 5, '5xl': 6 };
+        // type sizes — must match PHP type_steps() in inc/design-system.php
+        // Slugs with digit-letter MUST be kebab-cased (4-xl, 5-xl) because
+        // WP normalizes preset slugs the same way.
+        var typeSteps = { xs: -2, sm: -1, base: 0, lg: 1, xl: 2, xxl: 3, xxxl: 4, '4-xl': 5, '5-xl': 6 };
         Object.keys(typeSteps).forEach(function (step) {
             var p = typeSteps[step];
             var bm, bx, sm, sx;
@@ -304,8 +306,8 @@
         var liveCss = generateLiveCSS();
 
         var typeRows = '';
-        ['5xl', '4xl', 'xxxl', 'xxl', 'xl', 'lg', 'base', 'sm', 'xs'].forEach(function (step) {
-            var family = (step === '5xl' || step === '4xl' || step === 'xxxl' || step === 'xxl' || step === 'xl') ? 'heading' : 'body';
+        ['5-xl', '4-xl', 'xxxl', 'xxl', 'xl', 'lg', 'base', 'sm', 'xs'].forEach(function (step) {
+            var family = (step === '5-xl' || step === '4-xl' || step === 'xxxl' || step === 'xxl' || step === 'xl') ? 'heading' : 'body';
             typeRows += '<div class="row"><span class="label">' + step + '</span>' +
                 '<span class="sample" style="font-size:var(--' + prefix + '-font-size-' + step + ');font-family:var(--' + prefix + '-font-' + family + ')">The quick brown fox</span></div>';
         });
